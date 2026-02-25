@@ -1,0 +1,1 @@
+/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/wasm32-wasip1/release/rust.wasm: /Users/radu/projects/github.com/misc/bootcamp/components/rust/src/lib.rs /Users/radu/projects/github.com/misc/bootcamp/components/wit/component.wit

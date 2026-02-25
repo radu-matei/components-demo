@@ -1,0 +1,14 @@
+/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/deps/serde-11bf2fcd18de24d9.d: /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/build/serde-8b45a633799e4807/out/private.rs
+
+/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/deps/libserde-11bf2fcd18de24d9.rlib: /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/build/serde-8b45a633799e4807/out/private.rs
+
+/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/deps/libserde-11bf2fcd18de24d9.rmeta: /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/build/serde-8b45a633799e4807/out/private.rs
+
+/Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/radu/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/build/serde-8b45a633799e4807/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/release/build/serde-8b45a633799e4807/out

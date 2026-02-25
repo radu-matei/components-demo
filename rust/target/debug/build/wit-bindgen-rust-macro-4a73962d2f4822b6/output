@@ -1,0 +1,2 @@
+cargo:rerun-if-changed=build.rs
+cargo:rustc-env=DEBUG_OUTPUT_DIR=/Users/radu/projects/github.com/misc/bootcamp/components/rust/target/debug/build/wit-bindgen-rust-macro-4a73962d2f4822b6/out
